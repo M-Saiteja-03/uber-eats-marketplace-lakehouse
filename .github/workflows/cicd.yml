@@ -92,5 +92,4 @@ jobs:
         uses: databricks/setup-cli@main
 
       - name: Deploy Databricks bundle
-        if: ${{ env.DATABRICKS_HOST != '' && env.DATABRICKS_TOKEN != '' }}
         run: databricks bundle deploy --target "${{ needs.validate.outputs.target }}"
