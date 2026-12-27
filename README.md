@@ -8,8 +8,6 @@ The solution includes Unity Catalog setup, Auto Loader ingestion, a medallion ar
 
 ![Uber Eats Marketplace Lakehouse Data Model](docs/images/uber-eats-marketplace-lakehouse-data-model.png)
 
-Start with the overview, then use the technical guide as the execution runbook:
-
 - [Project Overview And Business Outcomes](docs/01_PROJECT_OVERVIEW_AND_BUSINESS_OUTCOMES.md)
 - [Technical Setup Deployment And Execution Guide](docs/02_TECHNICAL_SETUP_DEPLOYMENT_AND_EXECUTION_GUIDE.md)
 - [Genie Agent Instructions](docs/03_GENIE_AGENT_INSTRUCTIONS.md)
